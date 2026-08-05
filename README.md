@@ -1,4 +1,4 @@
-# DistributedFS
+# Replica-Distributed-File-System
 
 A compact, runnable distributed file system written in C++17. It is deliberately sized for a portfolio project rather than production, but its architecture mirrors real systems: a metadata control plane chooses replica placement, storage nodes persist file blocks, and a CLI coordinates uploads and reads.
 
