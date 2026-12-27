@@ -67,6 +67,6 @@ Every request uses a length-prefixed text header plus an optional binary body. T
 
 This project stores complete files at each replica and supports files up to 256 MiB per request. It intentionally does not implement chunking, consensus, authentication, checksums, rebalancing, or a quorum-based metadata service. Those are natural next milestones for a more advanced version.
 
-## Resume description
+<!-- ## Resume description
 
-> Built a C++17 distributed file system with a TCP metadata service and replicated storage nodes; implemented binary-safe framed messaging, durable metadata snapshots, three-way replication, heartbeat-based node discovery, atomic writes, and replica failover reads.
+> Built a C++17 distributed file system with a TCP metadata service and replicated storage nodes; implemented binary-safe framed messaging, durable metadata snapshots, three-way replication, heartbeat-based node discovery, atomic writes, and replica failover reads. -->
